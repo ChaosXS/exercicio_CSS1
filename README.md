@@ -8,4 +8,7 @@ Exercício de layout de portal de notícias. Contém a página `Noticias.html` e
 
 Abra `Noticias.html` no navegador. Alguns recursos de imagem referenciados não estão presentes na raiz do repositório; a apresentação completa necessita revisão.
 
-Projeto de estudo. A execução não foi validada nesta revisão.
+Projeto de estudo.
+
+## Revisão local — 22/12/2026
+Imagens não fornecidas foram substituídas por espaços reservados identificados, sem erros de recursos locais.
